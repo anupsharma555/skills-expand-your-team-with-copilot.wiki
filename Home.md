@@ -1,97 +1,128 @@
----
-
-# Welcome to the Expand Your Team with GitHub Copilot Coding Agent Wiki
-
-This wiki helps you get started with the project, understand its purpose, and find answers to common questions. 
 
 ---
 
-## 📖 About This Project
+# Home
 
-**What is this?**  
-This project teaches you how to use GitHub Copilot, an AI assistant that helps you write code and solve problems faster. It’s designed for students and teachers who want to improve teamwork and coding skills.
+## Overview
 
-**Why use it?**  
-- Make coding easier, even if you’re just starting.
-- Practice working together using GitHub and Copilot.
-- Learn new skills in JavaScript, Python, HTML, and CSS.
+Welcome to the **Expand Your Team with GitHub Copilot Coding Agent** project!  
+This repository is an exercise in integrating GitHub Copilot as a coding agent to help teams work more efficiently and collaboratively.
 
----
-
-## 🚀 Getting Started
-
-1. **Visit the project:**  
-   Go to the [repository main page](https://github.com/anupsharma555/skills-expand-your-team-with-copilot).
-
-2. **Download or open:**  
-   - Click the green **“Code”** button.
-   - Choose **“Open with GitHub Codespaces”** or **download ZIP**.
-
-3. **Follow the setup guide:**  
-   - Read the `README.md` file for detailed instructions.
-   - Check the `/docs` folder for extra help.
-
-**Requirements:**  
-- A GitHub account.
-- Basic GitHub knowledge (no coding experience needed).
+- **Primary Technologies:** JavaScript, Python, CSS, HTML, Shell
+- **Audience:** Developers and contributors
+- **Goal:** Make it easy to understand, contribute to, and extend this project using GitHub Copilot and best practices.
 
 ---
 
-## 🛠️ How to Use the Project
+## Table of Contents
 
-- Open any file in the `/examples` folder to see sample code and exercises.
-- Start typing in the code editor—Copilot will suggest code for you!
-- Try the exercises to see how Copilot helps solve problems.
-
----
-
-## 🤔 Frequently Asked Questions
-
-**How do I get Copilot’s help?**  
-Just start typing code. Copilot will make suggestions. You can accept, ignore, or ask for another suggestion.
-
-**Do I need to know how to code?**  
-No! The exercises are simple and Copilot guides you along the way.
-
-**Where do I find examples?**  
-They’re in the `/examples` folder.
-
-**What if I get stuck?**  
-- Ask a teammate or teacher.
-- Check the `README.md` and this wiki.
+1. [Project Structure](#project-structure)
+2. [Getting Started](#getting-started)
+3. [Development Workflow](#development-workflow)
+4. [Coding Guidelines](#coding-guidelines)
+5. [Using GitHub Copilot](#using-github-copilot)
+6. [FAQ & Troubleshooting](#faq--troubleshooting)
+7. [Contributing](#contributing)
+8. [Further Reading](#further-reading)
 
 ---
 
-## 💡 Contributing and Support
+## Project Structure
 
-**Want to help?**  
-- Suggest improvements by creating an “Issue” on the repository.
-- If you want to update content, let the project owner know.
+The repository follows a clear and modular directory layout:
 
-**Need support?**  
-- Use the “Discussions” tab on GitHub.
-- Contact the project owner via GitHub.
+```
+.
+├── src/                 # Main application source code (JavaScript, Python)
+│   ├── components/      # Reusable UI components (JS, CSS, HTML)
+│   ├── utils/           # Utility functions and helpers
+│   └── ...              
+├── public/              # Static assets (HTML, CSS, images)
+├── scripts/             # Shell scripts for automation
+├── tests/               # Automated test cases (JS, Python)
+├── docs/                # Documentation and guides
+└── ...
+```
 
----
-
-## 📂 Project Structure (Simple Overview)
-
-| Folder/File   | Purpose                        |
-|---------------|-------------------------------|
-| `/examples`   | Sample code and exercises      |
-| `/docs`       | Extra guides and documentation |
-| `/src`        | Main project code              |
-| `README.md`   | Project overview & setup guide |
-
----
-
-## 📝 Glossary
-
-- **Repository:** Where all project files are stored on GitHub.
-- **Copilot:** An AI assistant to help you code.
-- **Issue:** A way to ask for help or suggest a change.
-- **Pull Request:** A way to propose changes to the project.
+- Each language is organized into its own folder where feasible.
+- Keep files short and focused on a single responsibility.
 
 ---
 
-Feel free to copy and paste this markdown into your new wiki page. If you need more detailed pages (like a separate “Contributing” or “Getting Started” page), just ask!
+## Getting Started
+
+1. **Clone the repository:**
+   ```bash
+   git clone https://github.com/anupsharma555/skills-expand-your-team-with-copilot.git
+   cd skills-expand-your-team-with-copilot
+   ```
+
+2. **Environment setup:**
+   - See [Development Guide](../docs/how-to-develop.md) for detailed setup instructions for JavaScript, Python, and other dependencies.
+
+3. **Run the application:**
+   - Follow steps in the [Development Guide](../docs/how-to-develop.md).
+
+---
+
+## Development Workflow
+
+- **Feature branches:** Create a new branch for each feature or fix.
+- **Commits:** Write clear, descriptive commit messages.
+- **Pull Requests:** Open a PR for every change. Link relevant issues.
+- **Reviews:** All changes must be reviewed before merging.
+
+---
+
+## Coding Guidelines
+
+- Use only **HTML, CSS, JavaScript, and Python**.
+- Write clean, readable code with comments where necessary.
+- Follow the directory structure above.
+- Avoid long, monolithic files; split logic into modules/components.
+- Write simple code with minimal dependencies.
+
+---
+
+## Using GitHub Copilot
+
+- **Copilot as a Coding Agent:**  
+  Copilot can assist with code suggestions, documentation, and boilerplate. Use it to speed up repetitive tasks or explore new patterns.
+- **Best practices:**
+  - Review and understand Copilot suggestions before accepting.
+  - Edit suggestions to fit project style and requirements.
+  - Use Copilot to help write tests and documentation as well.
+
+---
+
+## FAQ & Troubleshooting
+
+- **Common Issues:**  
+  - Environment setup errors
+  - Dependency conflicts
+  - Linting/formatting issues
+
+- **Where to get help:**  
+  - Review [Development Guide](../docs/how-to-develop.md)
+  - Ask questions in issues or discussions tab
+
+---
+
+## Contributing
+
+- Read [CONTRIBUTING.md](../CONTRIBUTING.md) before submitting pull requests.
+- Code should be easy to read and maintain.
+- Non-technical staff may review code for clarity—avoid complex jargon.
+
+---
+
+## Further Reading
+
+- [GitHub Copilot documentation](https://docs.github.com/copilot)
+- [Development Guide](../docs/how-to-develop.md)
+- [Project issues](../issues)
+- [Pull Requests](../pulls)
+
+---
+
+Feel free to copy this structure into your Wiki Home page and expand each section as needed. If you’d like, I can help draft content for any section or generate templates for other Wiki pages.
